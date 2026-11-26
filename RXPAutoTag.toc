@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: RXPAutoTag
+## Notes: Mirrors the RestedXP targeting macro into a per-character macro that also tags the mob (instant spell, plus /petattack on pet classes).
+## Author: Nicklas
+## Version: 1.0
+## OptionalDeps: RXPGuides
+
+RXPAutoTag.lua
